@@ -1,0 +1,6 @@
+{
+  "name": "Casa Grand Mall 3D - كازا مول الافتراضي",
+  "description": "تجربة ثلاثية الأبعاد تفاعلية فاخرة لمول كازابلانكا: جولة سينمائية متطورة داخل وخارج المول، دليل المتاجر والمطاعم والمقاهي، وأبرز المعالم الترفيهية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
